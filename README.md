@@ -10,6 +10,8 @@ TradeFollow helps independent exporters and trade practitioners do the two jobs 
 
 ## Live demo
 
+Try it here: https://zhengjiang666.github.io/tradefollow/
+
 Open `index.html` in any modern browser, or serve the folder with any static host (GitHub Pages works out of the box).
 
 ## Why I built this
